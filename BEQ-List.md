@@ -1,4 +1,4 @@
-## Movies
+## Disc
 [1BR](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59711930 "AVS Forum | Home Theater Discussions And Reviews - Post 59711930") BD/DTS-HD MA 5.1 (June 2/2020)  
 [10 Cloverfield Lane](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56743108 "AVS Forum | Home Theater Discussions And Reviews - Post 56743108") 4K/UHD/ATMOS (Jan.23/2018)  
 [10 Minutes Gone](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58767278 "AVS Forum | Home Theater Discussions And Reviews - Post 58767278") BD/TrueHD 5.1 (Oct.29/2019)  
