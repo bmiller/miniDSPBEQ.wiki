@@ -558,6 +558,7 @@ Master Volume should be reduced well below reference levels until the movie star
 
 [The Informer](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59115088 "AVS Forum | Home Theater Discussions And Reviews - Post 59115088") BD/DTS-HD MA 5.1 (Dec.30/2019)  
 [Inglourious Basterds](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58457274 "AVS Forum | Home Theater Discussions And Reviews - Post 58457274") BD/DTS-HD MA 5.1 (Dec.15/2009)  
+[Inheritance](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59932720) TrueHD 5.1  
 [Inside Man](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58154412 "AVS Forum | Home Theater Discussions And Reviews - Post 58154412") BD/DTS-HD MA 5.1 (June 28/2011)  
 [Inside Man: Most Wanted](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58736172 "AVS Forum | Home Theater Discussions And Reviews - Post 58736172") BD/DTS-HD MA 5.1 (Sept.24/2019)  
 [Inside Out](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56846482 "AVS Forum | Home Theater Discussions And Reviews - Post 56846482") 4K/UHD/ATMOS (Sept.10/2019) BD/DTS-HD MA 5.1 (May 22/2018)  
@@ -623,6 +624,7 @@ Master Volume should be reduced well below reference levels until the movie star
 
 [Jojo Rabbit](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59215134 "AVS Forum | Home Theater Discussions And Reviews - Post 59215134") 4K/UHD/DTS-HD MA 5.1 (Feb.18/2020)  
 [Joker](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58976274 "AVS Forum | Home Theater Discussions And Reviews - Post 58976274") 4K/UHD/ATMOS (Jan.7/2020)  
+[Journey to China: The Mystery of Iron Mask](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59933076) BD/DTS-HD MA 5.1 (July 1/2020)  
 [Judy & Punch](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59385228 "AVS Forum | Home Theater Discussions And Reviews - Post 59385228") BD/DTS-HD MA 5.1 (Mar.16/2020)  
 [Juliet, Naked](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57109142 "AVS Forum | Home Theater Discussions And Reviews - Post 57109142") BD/DTS-HD MA 5.1 (Nov.13/2018)  
 
@@ -700,6 +702,7 @@ Master Volume should be reduced well below reference levels until the movie star
 [Léon: The Professional](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57765890 "AVS Forum | Home Theater Discussions And Reviews - Post 57765890") 4K/UHD/ATMOS (July 11/2017)  
 [Life](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56785632 "AVS Forum | Home Theater Discussions And Reviews - Post 56785632") 4K/UHD/ATMOS (Mar.1/2016)  
 [Life of Pi](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57967674 "AVS Forum | Home Theater Discussions And Reviews - Post 57967674") 4K/UHD+BD/DTS-HD MA 7.1 (Mar.12/2013)  
+[Life Like](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59932654) BD/DTS-HD MA 5.1 (May 14/2019)  
 [Light of My Life](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58759844 "AVS Forum | Home Theater Discussions And Reviews - Post 58759844") BD/DTS-HD MA 5.1 (Oct.8/2019)  
 [The Lighthouse](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59099172 "AVS Forum | Home Theater Discussions And Reviews - Post 59099172") BD/DTS-HD MA 5.1 (Jan.7/2020)  
 [Like a Boss](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59467950 "AVS Forum | Home Theater Discussions And Reviews - Post 59467950") BD/ATMOS (Apr.21/2020)  
@@ -844,6 +847,7 @@ Master Volume should be reduced well below reference levels until the movie star
 [Ocean's 8](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56714208 "AVS Forum | Home Theater Discussions And Reviews - Post 56714208") 4K/UHD/ATMOS (Sept.11/2018)  
 [Occupation](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56835808 "AVS Forum | Home Theater Discussions And Reviews - Post 56835808") BD/DTS-HD MA 5.1 (Sept.25/2018)  
 [Office Christmas Party](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56746334 "AVS Forum | Home Theater Discussions And Reviews - Post 56746334") BD/DTS-HD MA 7.1 (Apr.4/2017)  
+[The Old Guard](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59929730) Netflix DD+ Atmos (2020)  
 [The Old Man and the Gun](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57520756 "AVS Forum | Home Theater Discussions And Reviews - Post 57520756") BD/DTS-HD MA 5.1 (Jan.15/2019)  
 [Olympus Has Fallen](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57421646 "AVS Forum | Home Theater Discussions And Reviews - Post 57421646") BD/DTS-HD MA 5.1 (Aug.13/2013)  
 [Once Upon a Time in Hollywood](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58888758 "AVS Forum | Home Theater Discussions And Reviews - Post 58888758") 4K/UHD/DTS-HD MA 7.1 (Dec.10/2019)  
@@ -1240,6 +1244,7 @@ Master Volume should be reduced well below reference levels until the movie star
 [Wind River](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56771420 "AVS Forum | Home Theater Discussions And Reviews - Post 56771420") 4K/UHD/DTS-HD MA 5.1 (Nov.14/2017)  
 [Whiplash](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57726252 "AVS Forum | Home Theater Discussions And Reviews - Post 57726252") BD/DTS-HD MA 5.1 (Feb.24/2015)  
 [Who Framed Roger Rabbit](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59599848 "AVS Forum | Home Theater Discussions And Reviews - Post 59599848") BD/DTS-HD MA 5.1 (Mar. 12/2013)  
+[Wings Over Everest](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59933120) BD/DTS 5.1  
 [Winter's Bone](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59720240 "AVS Forum | Home Theater Discussions And Reviews - Post 59720240") BD/DTS-HD MA 5.1 (Oct.26/2010)  
 [The Witch](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57021792 "AVS Forum | Home Theater Discussions And Reviews - Post 57021792") BD/DTS-HD MA 5.1 (May 17/2016)  
 [The Wolf of Wall Street](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58449556 "AVS Forum | Home Theater Discussions And Reviews - Post 58449556") BD/DTS-HD MA 5.1 (Mar.25/2014)  
