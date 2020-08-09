@@ -1217,8 +1217,8 @@ Master Volume should be reduced well below reference levels until the movie star
 [Us](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58170592 "AVS Forum | Home Theater Discussions And Reviews - Post 58170592") 4K/UHD/ATMOS (June 18/2019)  
 [The Usual Suspects](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58277344 "AVS Forum | Home Theater Discussions And Reviews - Post 58277344") BD/DTS-HD MA 5.1 (Feb.13/2007)  
 
-[Valerian and the City of a Thousand Planets](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56758838 "AVS Forum | Home Theater Discussions And Reviews - Post 56758838") 4K/UHD/ATMOS (Nov.21/2017)  
 [Vacation](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59970848) BD/DTS-HD MA 5.1 (Nov. 3/2015)  
+[Valerian and the City of a Thousand Planets](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56758838 "AVS Forum | Home Theater Discussions And Reviews - Post 56758838") 4K/UHD/ATMOS (Nov.21/2017)  
 [Van Helsing](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57022658 "AVS Forum | Home Theater Discussions And Reviews - Post 57022658") 4K/UHD/DTS:X (Sept.12/2017)  
 [The Vanishing](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57767748 "AVS Forum | Home Theater Discussions And Reviews - Post 57767748") BD/DTS-HD MA 5.1 (Mar.5/2019)  
 [Venom](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57227384 "AVS Forum | Home Theater Discussions And Reviews - Post 57227384") 4K/UHD/ATMOS/DTS-HD MA 5.1 (Dec.18/2018)  
