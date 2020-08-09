@@ -383,7 +383,6 @@ Master Volume should be reduced well below reference levels until the movie star
 [Fate of the Furious (8)](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57963338 "AVS Forum | Home Theater Discussions And Reviews - Post 57963338") 4K/UHD/DTS:X (July 11/2017)  
 [Fast and Furious Presents: Hobbs & Shaw](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58731924 "AVS Forum | Home Theater Discussions And Reviews - Post 58731924") 4K/UHD/ATMOS (Nov.5/2019)  
 
-[Fatal Affair](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59959016) Netflix DD+ Atmos (2020)  
 [Fearless](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57757458 "AVS Forum | Home Theater Discussions And Reviews - Post 57757458") BD/DTS-HD MA 5.1 (Dec9/2008)  
 [Ferdinand](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57792454 "AVS Forum | Home Theater Discussions And Reviews - Post 57792454") 4K/UHD/ATMOS (Mar.13/2018)  
 [The Fifth Element](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56921780 "AVS Forum | Home Theater Discussions And Reviews - Post 56921780") 4K/UHD/ATMOS/(TrueHD/PCM SAFE) (July 11/2017)  
@@ -1331,6 +1330,7 @@ Master Volume should be reduced well below reference levels until the movie star
 [Eurovision Song Contest: The Story of Fire Saga](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59873410 "AVS Forum | Home Theater Discussions And Reviews - Post 59873410") Netflix DD+ (2020)  
 [The Expanse S4](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58953556 "AVS Forum | Home Theater Discussions And Reviews - Post 58953556") Amazon Prime DD+ (2019)  
 [Extraction](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59542552 "AVS Forum | Home Theater Discussions And Reviews - Post 59542552") Netflix DD+ ATMOS (2020)  
+[Fatal Affair](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59959016) Netflix DD+ Atmos (2020)  
 [For All Mankind](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58792374 "AVS Forum | Home Theater Discussions And Reviews - Post 58792374") AppleTV DD+ATMOS (2019)  
 [Formula 1: Drive to Survive S1](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57773258 "AVS Forum | Home Theater Discussions And Reviews - Post 57773258") Netflix DD+ ATMOS (2019)  
 [Formula 1: Drive to Survive S2](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59326722 "AVS Forum | Home Theater Discussions And Reviews - Post 59326722") Netflix DD+ ATMOS (2020)  
