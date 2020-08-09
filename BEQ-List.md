@@ -462,7 +462,7 @@ Master Volume should be reduced well below reference levels until the movie star
 [The Grudge](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59383768 "AVS Forum | Home Theater Discussions And Reviews - Post 59383768") BD/DTS-HD MA 5.1 (Mar.24/2020)  
 [Guardians of the Galaxy](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57703514 "AVS Forum | Home Theater Discussions And Reviews - Post 57703514") 4K/UHD/ATMOS BD/DTS-HD MA 7.1 (Dec.09/2014)  
 [Guardians of the Galaxy Vol 2](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56747116 "AVS Forum | Home Theater Discussions And Reviews - Post 56747116") 4K/UHD/ATMOS (Oct.1/2019) BD/DTS-HD MA 7.1 (Aug.22/2017)  
-[Gundala (Indonesian)](2019) BD/DTS-HD MA 5.1 (May 28/2020)  
+[Gundala (Indonesian)](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59973728) BD/DTS-HD MA 5.1 (May 28/2020)  
 [Guns Akimbo](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59509684 "AVS Forum | Home Theater Discussions And Reviews - Post 59509684") BD/DTS-HD MA 5.1 (Apr.28/2020)  
 
 [Hacksaw Ridge](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57716630 "AVS Forum | Home Theater Discussions And Reviews - Post 57716630") 4K/UHD/ATMOS (Feb.21/2016)  
