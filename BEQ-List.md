@@ -577,7 +577,7 @@ Master Volume should be reduced well below reference levels until the movie star
 
 [Into the Blue](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59453940 "AVS Forum | Home Theater Discussions And Reviews - Post 59453940") BD/DTS-HD MA 5.1 (Aug.15/2006)  
 [Into the Storm](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57158118 "AVS Forum | Home Theater Discussions And Reviews - Post 57158118") BD/DTS-HD MA 5.1 (Nov.18/2018)  
-[Invasion (Russian)] (https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59988624) BD/DTS-HD MA 5.1 (Mar. 13/2020) 
+[Invasion (Russian)](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59988624) BD/DTS-HD MA 5.1 (Mar. 13/2020) 
 [The Invisible Man](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59394686 "AVS Forum | Home Theater Discussions And Reviews - Post 59394686") 4K/UHD/ATMOS (May 26/2020)  
 
 [IP Man](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58479354 "AVS Forum | Home Theater Discussions And Reviews - Post 58479354") BD/DTS-HD MA 7.1 (July 27/2010)  
