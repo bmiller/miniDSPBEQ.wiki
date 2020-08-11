@@ -1441,6 +1441,7 @@ Master Volume should be reduced well below reference levels until the movie star
 [Spencer Confidential](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59337504 "AVS Forum | Home Theater Discussions And Reviews - Post 59337504") Netflix DD+ ATMOS (2020)  
 [Star Trek: Discovery S:2](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57657252 "AVS Forum | Home Theater Discussions And Reviews - Post 57657252") Amazon Prime DD+ (2018)  
 [Star Trek: Picard S:1](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59174798 "AVS Forum | Home Theater Discussions And Reviews - Post 59174798") Cable TV DD+ (2020)  
+[Stargirl S](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-60029290) 1 DC Universe DD+ (2020)  
 [Stranger Things S1](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58313440 "AVS Forum | Home Theater Discussions And Reviews - Post 58313440") Netflix DD+ ATMOS (2017)  
 [Stranger Things S2](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58314972 "AVS Forum | Home Theater Discussions And Reviews - Post 58314972") Netflix DD+ ATMOS (2018)  
 [Stranger Things S3](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58265196 "AVS Forum | Home Theater Discussions And Reviews - Post 58265196") Netflix DD+ (2019)  
