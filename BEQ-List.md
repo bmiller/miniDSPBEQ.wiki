@@ -266,10 +266,10 @@
 [Cutthroat Island](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57524390 "AVS Forum | Home Theater Discussions And Reviews - Post 57524390") BD/DTS-HD MA 7.1 (Oct.18/2016)  
 
 [Dark City](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56854796 "AVS Forum | Home Theater Discussions And Reviews - Post 56854796") BD/DTS-HD MA 7.1 (July 29/2008)  
-[Darkest Hour](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56735854 "AVS Forum | Home Theater Discussions And Reviews - Post 56735854") 4K/UHD/ATMOS (June 12/2018)  
-[The Darkest Minds](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57018676 "AVS Forum | Home Theater Discussions And Reviews - Post 57018676") 4K/UHD/ATMOS (Oct.30/2018)  
 [The Dark Tower](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56777222 "AVS Forum | Home Theater Discussions And Reviews - Post 56777222") 4K/UHD/ATMOS (Oct.31/2017)  
 [Dark Waters](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59430744 "AVS Forum | Home Theater Discussions And Reviews - Post 59430744") BD/DTS-HD MA 5.1 (Mar.3/2020)  
+[Darkest Hour](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56735854 "AVS Forum | Home Theater Discussions And Reviews - Post 56735854") 4K/UHD/ATMOS (June 12/2018)  
+[The Darkest Minds](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57018676 "AVS Forum | Home Theater Discussions And Reviews - Post 57018676") 4K/UHD/ATMOS (Oct.30/2018)  
 
 [The Davinci Code](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58221004 "AVS Forum | Home Theater Discussions And Reviews - Post 58221004") 4K/UHD/ATMOS (Oct.11/2016)  
 [Angels & Demons](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58221034 "AVS Forum | Home Theater Discussions And Reviews - Post 58221034") 4K/UHD/ATMOS (Oct.11/2016)  
@@ -327,6 +327,7 @@
 [Downsizing](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56737630 "AVS Forum | Home Theater Discussions And Reviews - Post 56737630") BD/DTS-HD MA 7.1 (Mar.20/2018)  
 [Dracula Untold](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56733932 "AVS Forum | Home Theater Discussions And Reviews - Post 56733932") 4K/UHD/DTS:X (Sept.12/2017)  
 [Dragged Across Concrete](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57811822 "AVS Forum | Home Theater Discussions And Reviews - Post 57811822") BD/DTS-HD MA 5.1 (Apr.30/2019)  
+[Dragon Kingdom (The Dark Kingdom)](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59861984) DVD/DTS 5.1 (Oct.15/2019)  
 [Dragonheart:Vengeance](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59242276 "AVS Forum | Home Theater Discussions And Reviews - Post 59242276") BD/DTS-HD MA 5.1 (Feb.4/2020)  
 [Dredd](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56866586 "AVS Forum | Home Theater Discussions And Reviews - Post 56866586") 4K/UHD/DTS:X (June 6/2017)  
 [Duck Duck Goose](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56735472 "AVS Forum | Home Theater Discussions And Reviews - Post 56735472") BD/DTS-HD MA 7.1 (July 23/2018)  
