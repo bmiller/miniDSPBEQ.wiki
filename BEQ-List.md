@@ -1459,6 +1459,7 @@ Master Volume should be reduced well below reference levels until the movie star
 [Truth Be Told S1](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58955460 "AVS Forum | Home Theater Discussions And Reviews - Post 58955460") AppleTV DD+ATMOS (2019)  
 [Uncut Gems](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59179002 "AVS Forum | Home Theater Discussions And Reviews - Post 59179002") Netflix DD+ ATMOS (2019)  
 [The Umbrella Academy](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57617498 "AVS Forum | Home Theater Discussions And Reviews - Post 57617498") Netflix DD 5.1 (2019)  
+[The Umbrella Academy S2](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-60030635) Netflix DD+ (2019)  
 [The Unauthorized Bash Brothers Experience](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58424314 "AVS Forum | Home Theater Discussions And Reviews - Post 58424314") Netflix DD+ (2019)  
 [The Vast of Night](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59729216 "AVS Forum | Home Theater Discussions And Reviews - Post 59729216") Amazon Prime DD+ (2019)  
 [Velvet Buzzsaw](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57555414 "AVS Forum | Home Theater Discussions And Reviews - Post 57555414") Netflix DD+ ATMOS (2019)  
