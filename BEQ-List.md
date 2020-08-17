@@ -174,7 +174,7 @@
 
 [The Boy](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59495674 "AVS Forum | Home Theater Discussions And Reviews - Post 59495674") BD/DTS-HD MA 5.1 (May 10/2016)  
 [Brahms: The Boy II](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-59636652 "AVS Forum | Home Theater Discussions And Reviews - Post 59636652") BD/DTS-HD MA 5.1 (May 19/2020)  
-[Bram Stoker's Dracula](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57857308 "AVS Forum | Home Theater Discussions And Reviews - Post 57857308") 4K/UHD/ATMOS (Oct.3/2017) - **Credits LFE jumps you at 0.0 seconds: Hot!**  
+[Bram Stoker's Dracula](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57857308 "AVS Forum | Home Theater Discussions And Reviews - Post 57857308") 4K/UHD/ATMOS (Oct.3/2017) - **Credits' LFE jumps you at 0.0 seconds: Hot!**  
 [Brave](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58544288 "AVS Forum | Home Theater Discussions And Reviews - Post 58544288") 4K/UHD/ATMOS (Sept.10/2019)  
 [Braveheart](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56815588 "AVS Forum | Home Theater Discussions And Reviews - Post 56815588") 4K/UHD/ATMOS (May 15/2018)  
 [Brawl in Cell Block 99](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56702620 "AVS Forum | Home Theater Discussions And Reviews - Post 56702620") BD/DTS-HD MA 5.1 (Dec.26/2017)  
