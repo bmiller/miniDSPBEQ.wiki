@@ -379,15 +379,15 @@
 **Warning** The Universal Menu screen LFE is HOT when you have the DTS:X BEQ loaded for most F&F Movies  
 Master Volume should be reduced well below reference levels until the movie starts playing. (especially Discs 4-8)  
 
-[The Fast and the Furious (1)](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56881060 "AVS Forum | Home Theater Discussions And Reviews - Post 56881060") 4K/UHD/DTS:X (Oct.2/2018)  
-[2 Fast 2 Furious (2)](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56898642 "AVS Forum | Home Theater Discussions And Reviews - Post 56898642") 4K/UHD/DTS:X (Oct.2/2018)  
-[Fast and the Furious:Tokyo Drift (3)](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56893542 "AVS Forum | Home Theater Discussions And Reviews - Post 56893542") 4K/UHD/DTS:X (Oct.2/2018)  
-[Fast & Furious (4)](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58204968 "AVS Forum | Home Theater Discussions And Reviews - Post 58204968") 4K/UHD/DTS:X (June 11/2019)  
-[Fast 5](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58169488 "AVS Forum | Home Theater Discussions And Reviews - Post 58169488") 4K/UHD/DTS:X (June 11/2019)  
-[Fast & Furious 6](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58206304 "AVS Forum | Home Theater Discussions And Reviews - Post 58206304") 4K/UHD/DTS:X (Mar.28/2017)  
-[Furious 7](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57963128 "AVS Forum | Home Theater Discussions And Reviews - Post 57963128") 4K/UHD/DTS:X (Mar.28/2017)  
-[Fate of the Furious (8)](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57963338 "AVS Forum | Home Theater Discussions And Reviews - Post 57963338") 4K/UHD/DTS:X (July 11/2017)  
-[Fast and Furious Presents: Hobbs & Shaw](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58731924 "AVS Forum | Home Theater Discussions And Reviews - Post 58731924") 4K/UHD/ATMOS (Nov.5/2019)  
+[The Fast and the Furious (1)](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56881060 "AVS Forum | Home Theater Discussions And Reviews - Post 56881060") 4K/UHD/DTS:X (Oct.2/2018) Note: Menu screen LFE HOT  
+[2 Fast 2 Furious (2)](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56898642 "AVS Forum | Home Theater Discussions And Reviews - Post 56898642") 4K/UHD/DTS:X (Oct.2/2018) Note: Menu screen LFE HOT  
+[Fast and the Furious:Tokyo Drift (3)](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-56893542 "AVS Forum | Home Theater Discussions And Reviews - Post 56893542") 4K/UHD/DTS:X (Oct.2/2018) Note: Menu screen LFE HOT  
+[Fast & Furious (4)](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58204968 "AVS Forum | Home Theater Discussions And Reviews - Post 58204968") 4K/UHD/DTS:X (June 11/2019) Note: Menu screen LFE HOT  
+[Fast 5](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58169488 "AVS Forum | Home Theater Discussions And Reviews - Post 58169488") 4K/UHD/DTS:X (June 11/2019) Note: Menu screen LFE HOT  
+[Fast & Furious 6](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58206304 "AVS Forum | Home Theater Discussions And Reviews - Post 58206304") 4K/UHD/DTS:X (Mar.28/2017) Note: Menu screen LFE HOT  
+[Furious 7](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57963128 "AVS Forum | Home Theater Discussions And Reviews - Post 57963128") 4K/UHD/DTS:X (Mar.28/2017) Note: Menu screen LFE HOT  
+[Fate of the Furious (8)](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57963338 "AVS Forum | Home Theater Discussions And Reviews - Post 57963338") 4K/UHD/DTS:X (July 11/2017) Note: Menu screen LFE HOT  
+[Fast and Furious Presents: Hobbs & Shaw](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-58731924 "AVS Forum | Home Theater Discussions And Reviews - Post 58731924") 4K/UHD/ATMOS (Nov.5/2019) Note: Menu screen LFE HOT  
 
 [Fearless](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57757458 "AVS Forum | Home Theater Discussions And Reviews - Post 57757458") BD/DTS-HD MA 5.1 (Dec9/2008)  
 [Ferdinand](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/post-57792454 "AVS Forum | Home Theater Discussions And Reviews - Post 57792454") 4K/UHD/ATMOS (Mar.13/2018)  
